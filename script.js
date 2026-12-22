@@ -58,7 +58,7 @@ function renderLocations(locations) {
   const container = $('#locations');
   container.replaceChildren();
 
-  const allowed = ['PENDING', 'IN PROGRESS', 'COMPLETED'];
+  const allowed = ['PENDING', 'IN PROGRESS', 'COMPLETED', 'CLASSIFIED'];
 
   for (const location of locations) {
     const status = allowed.includes(location.status)
@@ -106,7 +106,7 @@ function renderLogs(logs) {
   const container = $('#logs'); container.replaceChildren();
   if (!logs.length) {
     container.append(
-      make('p', 'loading', 'NO DEVELOPMENT RECORDS AVAILABLE YET_')
+      make('p', 'loading', 'NO TRANSMISSIONS AVAILABLE YET_')
     );
     return;
   }
@@ -126,7 +126,7 @@ async function init() {
     const github = data.project?.githubUrl;
     if (github && /^https:\/\/github\.com\//.test(github)) $('#github-link').href = github; else $('#github-link').hidden = true;
     const demo = data.project?.demoUrl;
-    if (demo && /^https:\/\//.test(demo)) { const access = $('#access-training'); access.href = demo; access.setAttribute('target','_blank'); access.setAttribute('rel','noopener noreferrer'); }
+    if (demo && /^https:\/\//.test(demo)) { const access = $('#access-training'); access.firstChild.textContent = 'ACCESS TRAINING '; access.href = demo; access.setAttribute('target','_blank'); access.setAttribute('rel','noopener noreferrer'); }
   } catch (error) {
     $('#case-grid').replaceChildren(make('p','error','DESIGN RECORDS OFFLINE — RUN THROUGH A LOCAL WEB SERVER.'));
     $('#roadmap').replaceChildren(make('p','error','ROADMAP DATA UNAVAILABLE.'));
