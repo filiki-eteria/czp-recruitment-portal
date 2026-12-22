@@ -2,7 +2,7 @@
 
 **The system is broken. You weren't invited here by accident.**
 
-The official recruitment portal for **Core Zion Protocol (CZP)** — a fictional hacktivist organization from *Steal This Game*, a first-person stealth-hacking game in development by **Filiki Eteria Games**.
+The official recruitment portal for **Core Zion Protocol (CZP)** - a fictional hacktivist organization from *Steal This Game*, a first-person stealth-hacking game in development by **Filiki Eteria Games**.
 
 This website is designed as an extension of the game's universe: part recruitment interface, part development showcase.
 
@@ -14,35 +14,17 @@ This website is designed as an extension of the game's universe: part recruitmen
 
 *Steal This Game* is a single-player, first-person stealth-hacking experience built around observation, infiltration, and player-driven problem-solving.
 
-Players take the role of a new recruit of Core Zion Protocol, an underground organization challenging powerful systems through digital and physical infiltration.
+CZP invites prospective operators to take part in a recruitment simulation. Observe patrols, scan devices and decide how to reach the target terminal. If a guard catches you, be ready to stand your ground with your katana.
 
-The game combines several planned gameplay systems:
+**Development stage** - Core gameplay prototyping.
 
-- **Reconnaissance & Exploitation** — identify vulnerable devices, research exploits, and compromise security infrastructure.
-- **Stealth & Guard AI** — navigate patrols, manage visibility and noise, and avoid detection.
-- **Security Subsystems** — manipulate surveillance cameras, doors, and other connected infrastructure.
-- **Duel Anchors** — a dedicated system for positioning first-person digital katana encounters.
-- **Manual Backdoor** — establish recovery points at designated terminals while preserving meaningful consequences.
-
-The game is designed around handcrafted environments, multiple infiltration approaches, and player mastery rather than traditional character upgrades.
-
-**Development status:** Pre-production / Early development.
-
-*Gameplay systems described above represent the intended design and are not all implemented.*
+Device connections, suspicion and coordinated security responses are playable in the internal prototype. Digital Duels are in design.
 
 ## The Recruitment Portal
 
-Rather than building a conventional promotional landing page, the goal was to create a website that feels like part of the game itself.
+The field manual introduces the simulation. Four design records distinguish prototypes from planned encounters. The roadmap covers the public demo (01–05) and full game (06–10). Campaign site identities remain classified while the locations are under consideration.
 
-The portal serves three purposes:
-
-**Worldbuilding.** Introduce Core Zion Protocol through its own fictional recruitment interface.
-
-**Game Design Showcase.** Present selected gameplay systems alongside the challenges and reasoning behind their design.
-
-**Development Transparency.** Share milestone progress, location development status, and authentic development logs as the project evolves.
-
-The portal is intentionally lightweight, responsive, and accessible without requiring a frontend framework.
+The archive carries short CZP transmissions for major milestones. Detailed development posts belong on the studio’s social channels.
 
 ## Technology
 
@@ -81,8 +63,8 @@ The public content file, `data/content.json`, controls:
 - Design case statuses: `DESIGNED`, `PROTOTYPED`, `IMPLEMENTED`.
 - Gameplay demonstrations, displayed only when enabled and available.
 - Development milestones and their completion states.
-- Independent progress tracking for Warehouse, Factory, and Office.
-- Development logs documenting actual project progress.
+- Clearance status for three campaign sites.
+- Short recruitment transmissions.
 - Links to the project repository and future playable demo.
 
 The portal is intended to evolve with the game rather than present unfinished features as completed work.
@@ -92,7 +74,7 @@ The portal is intended to evolve with the game rather than present unfinished fe
 Clone the repository:
 
 ```bash
-git clone https://github.com/Kode-n-Rolla/czp-recruitment-portal.git
+git clone https://github.com/filiki-eteria/czp-recruitment-portal.git
 cd czp-recruitment-portal
 ```
 
@@ -116,8 +98,8 @@ The goal is to build a stealth-hacking experience where understanding the enviro
 
 ---
 
-**Steal This Game** — In Development  
-**Core Zion Protocol** — Fictional Hactivist Organization  
-**Filiki Eteria Games** — Independent Game Development Studio
+**Steal This Game** - In Development  
+**Core Zion Protocol** - Fictional Hacktivist Organization  
+**Filiki Eteria Games** - Independent Game Development Studio
 
-*Observe. Infiltrate. Exploit. Make a difference.*
+*Infiltrate. Exploit. Subvert. Question.*
