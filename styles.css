@@ -552,7 +552,7 @@ button:focus-visible {
 }
 .roadmap {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 1px;
   background: #2b3829;
   border: 1px solid #2b3829;
@@ -933,4 +933,10 @@ button:focus-visible {
     animation: none !important;
     transition: none !important;
   }
+}
+
+.location-status.classified { color: var(--gold); }
+.roadmap-item, .milestone { overflow-wrap: anywhere; }
+@media (max-width: 1050px) {
+  .roadmap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
